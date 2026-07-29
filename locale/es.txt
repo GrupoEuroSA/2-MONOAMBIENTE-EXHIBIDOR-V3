@@ -1,0 +1,172 @@
+#: locale=es
+
+## Acción
+
+### URL
+PopupWebFrameBehaviour_5B596745_4C71_9239_41A1_A81C425517D2.url = https://grupoeurosa.com/ar/producto/b3d0?exhibidor=true&color=B3DN0
+PopupWebFrameBehaviour_54B06C7E_4C50_76CA_41C1_CC96B9856CFD.url = https://grupoeurosa.com/ar/producto/b3d0?exhibidor=true&color=B3DN0
+PopupWebFrameBehaviour_6F31BA96_4CD0_F25B_41CF_D3935DD123C4.url = https://grupoeurosa.com/ar/producto/betc0-2?exhibidor=true
+PopupWebFrameBehaviour_6E7B8B7E_4CD1_B2CB_41C7_93398F5A4C58.url = https://grupoeurosa.com/ar/producto/betc0-2?exhibidor=true
+PopupWebFrameBehaviour_54B39C7B_4C50_76CA_4197_FB8FC91C4F64.url = https://grupoeurosa.com/ar/producto/cl40?exhibidor=true&color=CL40N
+PopupWebFrameBehaviour_52E9B020_4C5C_5FBC_41D0_C4427F5D84BC.url = https://grupoeurosa.com/ar/producto/cl40?exhibidor=true&color=CL40N
+PopupWebFrameBehaviour_5518EDE4_4C53_F1FF_41B1_1660F78D837C.url = https://grupoeurosa.com/ar/producto/cl40?exhibidor=true&color=CL40N
+PopupWebFrameBehaviour_54D74B01_4BD4_617C_41BF_988AD00CF686.url = https://grupoeurosa.com/ar/producto/cl40?exhibidor=true&color=CL40N
+PopupWebFrameBehaviour_50AA280E_4CB0_9E4A_41A5_D9EA3FE6C5F3.url = https://grupoeurosa.com/ar/producto/cl40?exhibidor=true&color=CL40N
+PopupWebFrameBehaviour_5BFFB78E_4C70_F24A_41C0_D8CEB13E4290.url = https://grupoeurosa.com/ar/producto/cl40?exhibidor=true&color=CL40N
+PopupWebFrameBehaviour_50A5980F_4CB0_9E4A_41D1_6B3EE0A17FE9.url = https://grupoeurosa.com/ar/producto/cl?exhibidor=true&color=CLN
+PopupWebFrameBehaviour_5E7CD31D_4C51_B24E_41C1_28F93A452446.url = https://grupoeurosa.com/ar/producto/cl?exhibidor=true&color=CLN
+PopupWebFrameBehaviour_55FB0EA3_4C51_9279_41B7_84D83C1A7D47.url = https://grupoeurosa.com/ar/producto/cl?exhibidor=true&color=CLN
+PopupWebFrameBehaviour_54B0EC7C_4C50_76CE_41C5_A75C8437E617.url = https://grupoeurosa.com/ar/producto/cl?exhibidor=true&color=CLN
+PopupWebFrameBehaviour_6EE31F0C_4CD0_724F_41C9_C1C22D3F2C41.url = https://grupoeurosa.com/ar/producto/ef-37-n?exhibidor=true
+PopupWebFrameBehaviour_6E7B8B7F_4CD1_B2C9_41D1_204D787DDE54.url = https://grupoeurosa.com/ar/producto/ef-37-n?exhibidor=true
+PopupWebFrameBehaviour_6E7B8B82_4CD1_B23B_4181_1EB871ABBF18.url = https://grupoeurosa.com/ar/producto/es84b?exhibidor=true&color=ES84A
+PopupWebFrameBehaviour_6896C3AE_4CD1_924A_41A7_E00B646F9043.url = https://grupoeurosa.com/ar/producto/es84b?exhibidor=true&color=ES84A
+PopupWebFrameBehaviour_5BFFB78D_4C70_F24E_41CE_82AE190E4E3E.url = https://grupoeurosa.com/ar/producto/euro18?color=EURO18N?exhibidor=true
+PopupWebFrameBehaviour_56F7FC93_4BDC_209D_41A3_A4E8CB809B6E.url = https://grupoeurosa.com/ar/producto/euro18?color=EURO18N?exhibidor=true
+PopupWebFrameBehaviour_52F4601F_4C5C_5F84_41CF_75198547E2DD.url = https://grupoeurosa.com/ar/producto/euro18?color=EURO18N?exhibidor=true
+PopupWebFrameBehaviour_54B38C7A_4C50_76CA_41CC_14EBFFA7BBB9.url = https://grupoeurosa.com/ar/producto/euro18?color=EURO18N?exhibidor=true
+PopupWebFrameBehaviour_6E074019_4CD0_8E49_41CD_0839B5D143C2.url = https://grupoeurosa.com/ar/producto/gces84b?exhibidor=true&color=GCES84A
+PopupWebFrameBehaviour_6E7B6B81_4CD1_B239_41D1_9A67B0B9F349.url = https://grupoeurosa.com/ar/producto/gces84b?exhibidor=true&color=GCES84A
+PopupWebFrameBehaviour_6E78EB80_4CD1_B237_41C0_DB398276B916.url = https://grupoeurosa.com/ar/producto/interm?exhibidor=true&color=INTERMN
+PopupWebFrameBehaviour_688CEACF_4CD0_B3CA_41D1_48D86025CB0C.url = https://grupoeurosa.com/ar/producto/interm?exhibidor=true&color=INTERMN
+PopupWebFrameBehaviour_6FCB4087_4CD0_8E39_41C5_5D75D83FB6D7.url = https://grupoeurosa.com/ar/producto/mht18?exhibidor=true&color=MHT18N
+PopupWebFrameBehaviour_6F43794E_4CD0_9ECB_41D1_EF25EAC70514.url = https://grupoeurosa.com/ar/producto/mht18?exhibidor=true&color=MHT18N
+PopupWebFrameBehaviour_6E7B8B83_4CD1_B239_41CA_970A7B2FD22B.url = https://grupoeurosa.com/ar/producto/mht18?exhibidor=true&color=MHT18N
+PopupWebFrameBehaviour_6E7B1B80_4CD1_B237_41AA_37B9C7BD42A6.url = https://grupoeurosa.com/ar/producto/mht18?exhibidor=true&color=MHT18N
+PopupWebFrameBehaviour_5F86AB67_4C51_92F9_41D0_4F7D82E17242.url = https://grupoeurosa.com/ar/producto/moa18?exhibidor=true&color=MOA18N
+PopupWebFrameBehaviour_54B05C7D_4C50_76CE_41D2_26C8EC077BC5.url = https://grupoeurosa.com/ar/producto/moa18?exhibidor=true&color=MOA18N
+PopupWebFrameBehaviour_6E7E1B7D_4CD1_B2C9_41A0_8560E43B52BD.url = https://grupoeurosa.com/ar/producto/plc?color=PLCN?exhibidor=true
+PopupWebFrameBehaviour_54B1FC78_4C50_76D6_41C7_F8114822E2CB.url = https://grupoeurosa.com/ar/producto/plc?color=PLCN?exhibidor=true
+PopupWebFrameBehaviour_52F5701D_4C5C_5F85_41C8_C2F3EDEF8499.url = https://grupoeurosa.com/ar/producto/plc?color=PLCN?exhibidor=true
+PopupWebFrameBehaviour_6CC75E8C_4C74_6084_41AD_9DBFBA3F5045.url = https://grupoeurosa.com/ar/producto/plc?color=PLCN?exhibidor=true
+PopupWebFrameBehaviour_5BF1178B_4C70_F24A_41CB_BA7F020FC9B5.url = https://grupoeurosa.com/ar/producto/plc?color=PLCN?exhibidor=true
+PopupWebFrameBehaviour_5360CEF3_4CB1_93D9_41CF_9875C6102AE3.url = https://grupoeurosa.com/ar/producto/plc?color=PLCN?exhibidor=true
+PopupWebFrameBehaviour_572E439A_4C50_724B_41C9_A68B2AE9233B.url = https://grupoeurosa.com/ar/producto/plc?color=PLCN?exhibidor=true
+PopupWebFrameBehaviour_50A69810_4CB0_9E56_41CF_F0CF708F868B.url = https://grupoeurosa.com/ar/producto/se18?exhibidor=true&color=SE18N
+PopupWebFrameBehaviour_530B4C77_4CB1_96D9_41C5_4982A6D15E58.url = https://grupoeurosa.com/ar/producto/se18?exhibidor=true&color=SE18N
+PopupWebFrameBehaviour_54B31C79_4C50_76D6_41AA_8215D77DCE2F.url = https://grupoeurosa.com/ar/producto/sierra?exhibidor=true&color=SIERRAN
+PopupWebFrameBehaviour_5BFE878C_4C70_F24E_41D0_6AC53A0C8F85.url = https://grupoeurosa.com/ar/producto/sierra?exhibidor=true&color=SIERRAN
+PopupWebFrameBehaviour_51C3D4A2_4C6B_E0BC_41A2_03486A979E98.url = https://grupoeurosa.com/ar/producto/sierra?exhibidor=true&color=SIERRAN
+PopupWebFrameBehaviour_52F3501E_4C5C_5F87_41D2_AC3E5A30B004.url = https://grupoeurosa.com/ar/producto/sierra?exhibidor=true&color=SIERRAN
+PopupWebFrameBehaviour_5BF0078A_4C70_F24A_41D0_E38D69A5F70B.url = https://grupoeurosa.com/ar/producto/top?color=TOPN&exhibidor=true
+PopupWebFrameBehaviour_1FB4E6FF_425E_8168_41C6_D5B639DA3FAA.url = https://grupoeurosa.com/ar/producto/top?color=TOPN&exhibidor=true
+PopupWebFrameBehaviour_54B58C76_4C50_76DB_41B8_029A760DE18B.url = https://grupoeurosa.com/ar/producto/top?color=TOPN&exhibidor=true
+PopupWebFrameBehaviour_52F0C01A_4C5C_5F8C_41D1_A6A03376588B.url = https://grupoeurosa.com/ar/producto/top?color=TOPN&exhibidor=true
+PopupWebFrameBehaviour_51D5317A_4C54_218F_41C4_9BE3E2DDA4A9.url = https://grupoeurosa.com/ar/producto/um30?exhibidor=true
+PopupWebFrameBehaviour_54B0FC7C_4C50_76CE_41D2_12E280214D0A.url = https://grupoeurosa.com/ar/producto/um30?exhibidor=true
+PopupWebFrameBehaviour_50A4C80D_4CB0_9E4E_41CC_AEA3521E4C5B.url = https://grupoeurosa.com/ar/productos?categoria=sistema-sip?exhibidor=true
+PopupWebFrameBehaviour_52F4801F_4C5C_5F85_41CF_F2C983141B7B.url = https://grupoeurosa.com/ar/productos?categoria=sistema-sip?exhibidor=true
+PopupWebFrameBehaviour_6E7B0B7E_4CD1_B2CB_41C6_D89F914736C2.url = https://grupoeurosa.com/ar/productos?categoria=sistema-sip?exhibidor=true
+PopupWebFrameBehaviour_5C9229B4_4BEC_E084_41B0_CBDBBC0287DD.url = https://grupoeurosa.com/ar/productos?categoria=sistema-sip?exhibidor=true
+PopupWebFrameBehaviour_551D7DE2_4C53_F1FB_4172_6F4C1154BE8A.url = https://grupoeurosa.com/ar/productos?categoria=sistema-sip?exhibidor=true
+PopupWebFrameBehaviour_54B20C7A_4C50_76CA_41C7_3FBC6798426F.url = https://grupoeurosa.com/ar/productos?categoria=sistema-sip?exhibidor=true
+PopupWebFrameBehaviour_6FB0ED6C_4CD0_76CE_41D0_2DD984A1733D.url = https://grupoeurosa.com/ar/productos?categoria=sistema-sip?exhibidor=true
+PopupWebFrameBehaviour_5BFEE78C_4C70_F24E_41A6_631B88EFE57B.url = https://grupoeurosa.com/ar/productos?categoria=sistema-sip?exhibidor=true
+
+## Media
+
+### Título
+panorama_7DEBE793_449B_4A03_41BC_53F459916901.label = Cocina_Claro
+panorama_4F91E17F_4375_4602_419B_C30FDDA72E7C.label = Cocina_Osc
+panorama_7CAC14DF_4495_CE03_41C4_C1FA28F387E3.label = Dormitorio_Claro
+panorama_4E641E57_4375_DA02_41A6_9CE796E5314B.label = Dormitorio_Oscuro
+panorama_7CC52E6D_4494_DA06_41C4_1BB51C21EA18.label = Living_Claro
+panorama_4FB02740_4375_4A7D_41BD_ADEF4AAD1674.label = Living_Osc
+panorama_7D0249A6_4495_4602_41BF_182010B39BE6.label = PrincilapaL_Claro
+panorama_4E68B2D4_4375_CA05_41BD_6FEDD87D0D5B.label = Principal
+
+## Skin
+
+### Imágen
+Image_0D2A143A_4256_80E9_4196_330BC052532B.url = skin/Image_0D2A143A_4256_80E9_4196_330BC052532B_es.png
+Image_0D515B3E_4256_80E8_41B0_AC6B0B62CCD7.url = skin/Image_0D515B3E_4256_80E8_41B0_AC6B0B62CCD7_es.png
+Image_0D5488B6_4256_81F8_4174_F1455E2454C1.url = skin/Image_0D5488B6_4256_81F8_4174_F1455E2454C1_es.png
+Image_0D553A59_4256_80A8_41C2_1253A0BA9B3F.url = skin/Image_0D553A59_4256_80A8_41C2_1253A0BA9B3F_es.png
+Image_0D5C0CC6_4256_8198_41C9_D1D0CE60C6BB.url = skin/Image_0D5C0CC6_4256_8198_41C9_D1D0CE60C6BB_es.png
+Image_17CFC418_4256_80A8_41A9_D74E474152BC.url = skin/Image_17CFC418_4256_80A8_41A9_D74E474152BC_es.png
+Image_4199AAC1_54D9_2CB9_41D0_0AE325D2EA25_mobile.url = skin/Image_4199AAC1_54D9_2CB9_41D0_0AE325D2EA25_mobile_es.png
+Image_46158093_54D9_3CD9_41C7_B6255B6F72EB_mobile.url = skin/Image_46158093_54D9_3CD9_41C7_B6255B6F72EB_mobile_es.png
+Image_4C1C068B_CB3E_594E_41D7_2297BC283FB6.url = skin/Image_4C1C068B_CB3E_594E_41D7_2297BC283FB6_es.png
+Image_4F33925B_54EA_DC49_41A1_0FB9FADEC888_mobile.url = skin/Image_4F33925B_54EA_DC49_41A1_0FB9FADEC888_mobile_es.png
+Image_54A0AA87_4254_538D_41BE_A07D777179CC.url = skin/Image_54A0AA87_4254_538D_41BE_A07D777179CC_es.png
+Image_5A254A64_4254_7282_41CD_8C6FFBF12410.url = skin/Image_5A254A64_4254_7282_41CD_8C6FFBF12410_es.png
+Image_5BBC5C65_43B5_5E07_41A6_1345CF1655E3_mobile.url = skin/Image_5BBC5C65_43B5_5E07_41A6_1345CF1655E3_mobile_es.png
+Image_602F3F5B_4273_80AF_41C6_646B1379E6A4.url = skin/Image_602F3F5B_4273_80AF_41C6_646B1379E6A4_es.png
+Image_63C600C1_4272_8198_41AF_32407B59C201.url = skin/Image_63C600C1_4272_8198_41AF_32407B59C201_es.png
+Image_656C8BB8_43F5_5A0E_41D0_24500B5AD9DD_mobile.url = skin/Image_656C8BB8_43F5_5A0E_41D0_24500B5AD9DD_mobile_es.png
+Image_69F8A32C_438D_CA06_41A6_D573BBB991DE_mobile.url = skin/Image_69F8A32C_438D_CA06_41A6_D573BBB991DE_mobile_es.png
+Image_6EB4A155_4395_4606_41A1_0C9E15D03A38.url = skin/Image_6EB4A155_4395_4606_41A1_0C9E15D03A38_es.png
+Image_6EB4A155_4395_4606_41A1_0C9E15D03A38_mobile.url = skin/Image_6EB4A155_4395_4606_41A1_0C9E15D03A38_mobile_es.png
+Image_7556058E_5516_A6C5_41D4_DF28DFB6EA06_mobile.url = skin/Image_7556058E_5516_A6C5_41D4_DF28DFB6EA06_mobile_es.png
+Image_854BA266_5516_A245_41C9_63F8B31E2289_mobile.url = skin/Image_854BA266_5516_A245_41C9_63F8B31E2289_mobile_es.png
+Image_85FFCBB2_5512_A2DD_41D3_C92E4491CC7F_mobile.url = skin/Image_85FFCBB2_5512_A2DD_41D3_C92E4491CC7F_mobile_es.png
+Image_8720A393_5512_A2DC_41D2_110B0C6A3679_mobile.url = skin/Image_8720A393_5512_A2DC_41D2_110B0C6A3679_mobile_es.png
+Image_874513C2_5513_E2BD_41BC_49786838DCD2_mobile.url = skin/Image_874513C2_5513_E2BD_41BC_49786838DCD2_mobile_es.png
+Image_88683FDA_550E_A24D_41C3_F8BC34188B4C_mobile.url = skin/Image_88683FDA_550E_A24D_41C3_F8BC34188B4C_mobile_es.png
+Image_894F8A8B_5512_62C3_41D3_D777A07878F9_mobile.url = skin/Image_894F8A8B_5512_62C3_41D3_D777A07878F9_mobile_es.png
+Image_8C51D9F4_550D_EE45_41CA_715E8DFD21E1_mobile.url = skin/Image_8C51D9F4_550D_EE45_41CA_715E8DFD21E1_mobile_es.png
+Image_9A79D7B3_5512_A2C3_41D0_2C3A266056A4_mobile.url = skin/Image_9A79D7B3_5512_A2C3_41D0_2C3A266056A4_mobile_es.png
+Image_B8B085A4_5536_66C5_41C3_16AACB0D5C31_mobile.url = skin/Image_B8B085A4_5536_66C5_41C3_16AACB0D5C31_mobile_es.png
+Image_B8B115A6_5536_66C5_41C4_0C0F0552AD46_mobile.url = skin/Image_B8B115A6_5536_66C5_41C4_0C0F0552AD46_mobile_es.png
+Image_B8B125A5_5536_66C7_41D5_1B41BC4A02C1_mobile.url = skin/Image_B8B125A5_5536_66C7_41D5_1B41BC4A02C1_mobile_es.png
+Image_B8B155A5_5536_66C7_4177_E692778713F2_mobile.url = skin/Image_B8B155A5_5536_66C7_4177_E692778713F2_mobile_es.png
+Image_B8B195A5_5536_66C7_41B1_903DECF64C26_mobile.url = skin/Image_B8B195A5_5536_66C7_41B1_903DECF64C26_mobile_es.png
+Image_B8B1A5A5_5536_66C7_41D1_62507513677B_mobile.url = skin/Image_B8B1A5A5_5536_66C7_41D1_62507513677B_mobile_es.png
+Image_B8B1F5A4_5536_66C5_418C_75AAAF9BB0B1_mobile.url = skin/Image_B8B1F5A4_5536_66C5_418C_75AAAF9BB0B1_mobile_es.png
+Image_B8B2C5A6_5536_66C5_41D3_F7CF87A85636_mobile.url = skin/Image_B8B2C5A6_5536_66C5_41D3_F7CF87A85636_mobile_es.png
+Image_B8F87A77_5537_E243_41C3_A658813E679A_mobile.url = skin/Image_B8F87A77_5537_E243_41C3_A658813E679A_mobile_es.png
+Image_B8F8BA77_5537_E243_41C6_A4AD05436705_mobile.url = skin/Image_B8F8BA77_5537_E243_41C6_A4AD05436705_mobile_es.png
+Image_B8F8DA77_5537_E243_41AF_E442A7DCC09C_mobile.url = skin/Image_B8F8DA77_5537_E243_41AF_E442A7DCC09C_mobile_es.png
+Image_B8F8EA77_5537_E243_41D3_5D1557B71530_mobile.url = skin/Image_B8F8EA77_5537_E243_41D3_5D1557B71530_mobile_es.png
+Image_B8F9EA76_5537_E245_41C7_D1803A313D4F_mobile.url = skin/Image_B8F9EA76_5537_E245_41C7_D1803A313D4F_mobile_es.png
+Image_B8FB0A78_5537_E24D_41BC_A6CE878E76D4_mobile.url = skin/Image_B8FB0A78_5537_E24D_41BC_A6CE878E76D4_mobile_es.png
+Image_B8FB5A78_5537_E24D_41D4_D1EE8FD17C3A_mobile.url = skin/Image_B8FB5A78_5537_E24D_41D4_D1EE8FD17C3A_mobile_es.png
+Image_B8FB7A78_5537_E24D_41D2_EB6343388001_mobile.url = skin/Image_B8FB7A78_5537_E24D_41D2_EB6343388001_mobile_es.png
+Image_BFDC1DEE_5536_A644_41B1_234DB8E511FE_mobile.url = skin/Image_BFDC1DEE_5536_A644_41B1_234DB8E511FE_mobile_es.png
+Image_BFDC4DEE_5536_A644_41CC_957E6E9C2009_mobile.url = skin/Image_BFDC4DEE_5536_A644_41CC_957E6E9C2009_mobile_es.png
+Image_BFDCADEE_5536_A644_41B0_2AE6DC2046D1_mobile.url = skin/Image_BFDCADEE_5536_A644_41B0_2AE6DC2046D1_mobile_es.png
+Image_BFDD3DF0_5536_A65C_41C5_D4DB6233EA7D_mobile.url = skin/Image_BFDD3DF0_5536_A65C_41C5_D4DB6233EA7D_mobile_es.png
+Image_BFDD8DEF_5536_A643_41D4_4AAEB9CEAAF9_mobile.url = skin/Image_BFDD8DEF_5536_A643_41D4_4AAEB9CEAAF9_mobile_es.png
+Image_BFDD9DEF_5536_A643_41CE_D03DE43E8AA4_mobile.url = skin/Image_BFDD9DEF_5536_A643_41CE_D03DE43E8AA4_mobile_es.png
+Image_BFDDDDEF_5536_A643_41CB_81FE5A12E935_mobile.url = skin/Image_BFDDDDEF_5536_A643_41CB_81FE5A12E935_mobile_es.png
+Image_BFDDEDEF_5536_A643_41D4_89B1E9E020FE_mobile.url = skin/Image_BFDDEDEF_5536_A643_41D4_89B1E9E020FE_mobile_es.png
+Image_D96692C0_5573_A2BD_41B9_5B1948E6E5E4_mobile.url = skin/Image_D96692C0_5573_A2BD_41B9_5B1948E6E5E4_mobile_es.png
+Image_DA7B1617_5577_E5C4_419B_50D9DDA19762_mobile.url = skin/Image_DA7B1617_5577_E5C4_419B_50D9DDA19762_mobile_es.png
+
+### Texto Multilínea
+HTMLText_F542DE94_CB16_495B_41E0_FC5E82F97DC6_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:1.4120667522464712vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:1.41vh;font-family:'Gotham Thin';">Seleccione estilo</SPAN></SPAN></DIV></div>
+HTMLText_8AE97286_CB16_7946_41DB_9EB8C064839B_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:1.4120667522464712vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:1.41vh;font-family:'Gotham Thin';">Seleccione estilo</SPAN></SPAN></DIV></div>
+HTMLText_F56BF5ED_CB16_DACA_41D8_508B6E42AF2E_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:1.4120667522464712vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:1.41vh;font-family:'Gotham Thin';">Seleccione estilo</SPAN></SPAN></DIV></div>
+HTMLText_7F0CDF20_449D_5A3D_41B0_F27CA0C0469E_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:1.4120667522464712vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:1.41vh;font-family:'Gotham Thin';">Seleccione estilo</SPAN></SPAN></DIV></div>
+HTMLText_F542FE94_CB16_495B_41DC_0EDF2BA26AFE_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:1.4814814814814825vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:1.48vh;font-family:'Gotham Medium';">Soft</SPAN></SPAN></DIV></div>
+HTMLText_8AE91286_CB16_7946_41E6_EC59E32A6EF4_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:1.4814814814814825vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:1.48vh;font-family:'Gotham Medium';">Soft</SPAN></SPAN></DIV></div>
+HTMLText_F56BD5ED_CB16_DACA_41DF_986F393FADC5_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:1.4814814814814825vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:1.48vh;font-family:'Gotham Medium';">Soft</SPAN></SPAN></DIV></div>
+HTMLText_208E4193_448C_C602_41C8_E3858AE39C52_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:1.4814814814814825vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:1.48vh;font-family:'Gotham Medium';">Soft</SPAN></SPAN></DIV></div>
+HTMLText_20546BD4_448C_BA05_41C3_8DE841DA5874_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:1.4814814814814825vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:1.48vh;font-family:'Gotham Medium';">Urban</SPAN></SPAN></DIV></div>
+HTMLText_8AE8D285_CB16_793A_41C6_7DCB26366C84_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:1.4814814814814825vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:1.48vh;font-family:'Gotham Medium';">Urban</SPAN></SPAN></DIV></div>
+HTMLText_F56B15ED_CB16_DACA_41D9_B12E02410928_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:1.4814814814814825vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:1.48vh;font-family:'Gotham Medium';">Urban</SPAN></SPAN></DIV></div>
+HTMLText_F542BE94_CB16_495B_41E3_58E42076EFBD_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:1.4814814814814825vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:1.48vh;font-family:'Gotham Medium';">Urban</SPAN></SPAN></DIV></div>
+HTMLText_5712D6EC_4D8E_3498_41D1_D88806277617_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:5.12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:5.12px;font-family:'Gotham Medium';">Antracita</SPAN></SPAN></DIV></div>
+HTMLText_57052B51_4D8E_1D88_41CB_CD327DEC437B_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:5.12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:5.12px;font-family:'Gotham Medium';">Giade</SPAN></SPAN></DIV></div>
+HTMLText_5885E08B_4CB6_EC99_41D1_B76B06426805_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:5.12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:5.12px;font-family:'Gotham Medium';">Golden</SPAN></SPAN></DIV></div>
+HTMLText_54FE9EF4_4DB6_148F_41C3_D5EF154247FF_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:5.12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:5.12px;font-family:'Gotham Medium';">Terra</SPAN></SPAN></DIV></div>
+HTMLText_63347866_43F7_4602_41B0_4A59AFF521C8_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:5.12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:5.12px;font-family:'Gotham Thin';">Seleccione color</SPAN></SPAN></DIV></div>
+HTMLText_5577746E_55F2_6645_41CD_791E48C109D5_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:3.84px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:3.84px;font-family:'Gotham Medium';">Línea </SPAN></SPAN></DIV><DIV STYLE="text-align:center;font-size:3.84px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:3.84px;font-family:'Gotham Medium';">Elementa</SPAN></SPAN></DIV></div>
+HTMLText_55789230_55FE_BDDD_41B0_D9EE4EB9E263_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:3.84px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:3.84px;font-family:'Gotham Medium';">Paseo</SPAN></SPAN></DIV><DIV STYLE="text-align:center;font-size:3.84px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:3.84px;font-family:'Gotham Medium';">Virtual</SPAN></SPAN></DIV></div>
+HTMLText_5B7831E7_43BB_C602_41CF_6E1E7AA1234F_mobile.html = <div style="text-align:left; color:#000; "><p STYLE="margin:0; line-height:5.12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:3.84px;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:5.12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:3.84px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:center;font-size:5.12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:5.12px;font-family:'Gotham Thin';">Seleccione ambiente</SPAN></SPAN></DIV></div>
+HTMLText_191F987B_44BD_4602_41C8_BBD0D28A1CDF_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:1.9255455712451863vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:1.93vh;font-family:'Gotham Light';">Estilo Urban</SPAN></SPAN></DIV></div>
+HTMLText_182D50A2_44B4_C602_41B2_60400B2DB24C_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:2.1822849807445457vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:2.18vh;font-family:'Gotham Medium';">Paseo Virtual | Grupo Euro</SPAN></SPAN></DIV></div>
+HTMLText_1E96318B_44BD_C602_41C7_3E19B65FE8B2_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:1.9255455712451863vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:1.93vh;font-family:'Gotham Light';">Estilo Soft</SPAN></SPAN></DIV></div>
+HTMLText_FB15FE37_5576_A5C3_41BF_B6673F4CA673_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:11.2px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:11.2px;font-family:'Gotham Light';">Antracita</SPAN></SPAN></DIV></div>
+HTMLText_F9168A27_5576_EDC3_41C2_66F038A7CFC8_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:11.2px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:11.2px;font-family:'Gotham Light';">Giade</SPAN></SPAN></DIV></div>
+HTMLText_F2B208CF_5576_AE43_41CA_3B610D53B99D_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:11.2px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:11.2px;font-family:'Gotham Light';">Golden</SPAN></SPAN></DIV></div>
+HTMLText_FF4A9987_5576_EEC3_41A6_F8E9B72189D6_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:11.2px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:11.2px;font-family:'Gotham Light';">Terra</SPAN></SPAN></DIV></div>
+HTMLText_44659CBC_54DA_E4CF_41AC_86BC7012B0B3_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:18.88px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:18.88px;font-family:'Gotham Medium';">Línea Elementa | Grupo Euro</SPAN></SPAN></DIV></div>
+HTMLText_42B0B1D3_CB36_7ADE_41E3_AE32DABF4447.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:right;font-size:4.450149764655544vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:4.45vw;font-family:'Gotham';">Presione </SPAN><SPAN STYLE="color:#ffffff;font-size:4.45vw;font-family:'Gotham Medium';">Maximizar pantalla </SPAN><SPAN STYLE="color:#ffffff;font-size:4.45vw;font-family:'Gotham';">y luego el ícono de</SPAN><SPAN STYLE="color:#ffffff;font-size:4.45vw;font-family:'Gotham Medium';"> Play</SPAN><SPAN STYLE="color:#ffffff;font-size:4.45vw;font-family:'Gotham';"> en el centro de la pantalla.</SPAN></SPAN></DIV></div>
+
+## Tour
+
+### Descripción
+
+### Título
+tour.name = GE MONOAMBIENTE EXHIBIDOR V2
